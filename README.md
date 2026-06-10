@@ -8,7 +8,7 @@ Biology at **Burke Medical Research Institute / Weill Cornell Medicine** →
 Staff Scientist at **Albert Einstein College of Medicine**.
 
 My research focuses on **H1 linker histones** and their role in transcriptional
-regulation, using mouse embryonic stem cells (mESCs) as a model system.
+and epigenetic regulation, using mouse embryonic stem cells (mESCs) as a model system as well as other mouse and human cell lines.
 I combine wet-lab approaches (ChIP-seq, CUT&Tag, PRO-seq, ATAC-seq, Hi-C)
 with computational analysis in R/Bioconductor.
 
